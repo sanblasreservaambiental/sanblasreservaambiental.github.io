@@ -1,0 +1,10 @@
+# San Blas Reserva Ambiental es un proyecto interno: no debe salir en buscadores.
+# Las páginas HTML llevan <meta name="robots" content="noindex, follow"> y deben
+# seguir siendo rastreables para que los buscadores lean ese noindex: NO añadir
+# "Disallow: /". Los PDF no admiten meta robots y GitHub Pages no permite
+# la cabecera X-Robots-Tag, así que se bloquea su rastreo aquí.
+# Este archivo vale para todo sanblasreservaambiental.org (incluidas /materiales/,
+# /dossier/ y /san-blas-experiencia-creativa/).
+User-agent: *
+Disallow: /*.pdf$
+Disallow: /*.PDF$
